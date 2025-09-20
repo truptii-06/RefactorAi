@@ -1,0 +1,9 @@
+streamlit
+libcst
+radon
+ruff
+pytest
+torch
+transformers
+GitPython
+reportlab
